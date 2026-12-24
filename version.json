@@ -1,6 +1,6 @@
 {
-  "versionCode": 4,
-  "versionName": "1.0.3",
-  "changelog": "Hitung otomatis, jadwal angsuran margin menurun (bulat kebawah Rp 100).",
-  "downloadUrl": "https://github.com/dadankomida/kalkom-update/releases/download/v1.0.3/KAL-KOM.v.1.0.3.apk"
+  "versionCode": 5,
+  "versionName": "1.0.4",
+  "changelog": "Hitung otomatis, jadwal angsuran margin menurun (bulat kebawah Rp 100), perbaikan angsuran grace periode sanitasi dan arta",
+  "downloadUrl": "https://github.com/dadankomida/kalkom-update/releases/download/v.1.0.4/KAL-KOM.v.1.0.4.apk"
 }
